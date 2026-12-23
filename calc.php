@@ -188,34 +188,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
         <h1>Калькулятор услуг</h1>
         <form id="orderForm" action="checkout.php" method="post">
 
-            <!-- Блок выбора основного тарифа (Радио) -->
-            <h2>1. Выберите сувенир</h2>
-            <div class="radio-group">
-            </div>
-
-            <!-- Количество / Срок -->
-            <h2>2. Нужное количество</h2>
-            <div class="quantity-block">
-            </div>
-
-            <!-- Блок дополнительных услуг (Чекбоксы) -->
-            <h2>3. Выберите нанесение</h2>
-            <div class="checkbox-group">
-            </div>
-
-            <!-- Блок "Выбрано:" -->
-            <div class="selected-items">
-                <h3>📋 Выбрано:</h3>
-            </div>
-
-            <!-- Итог -->
-            <div class="total-block">
-                Итого: <span id="totalPrice">0</span> ₽
-            </div>
-
-            <!-- Данные покупателя -->
-            <h2>4. Ваши данные для получения счёта на оплату на почту</h2>
-
             <!-- CAPTCHA -->
             <h2>5. Проверка: вы не робот?</h2>
             <div class="captcha-block">
