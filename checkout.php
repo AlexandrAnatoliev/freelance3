@@ -61,11 +61,6 @@ $customerName   = htmlspecialchars($_POST['customer_name'] ?? '');
 $customerEmail  = $_POST['customer_email'] ?? '';
 $customerPhone  = htmlspecialchars($_POST['customer_phone'] ?? '');
 
-// Проверка обязательных полей
-if (!$itemNameKey) {
-    die('Ошибка: Не выбран товар.');
-}
-
 if (empty($customerEmail)) {
     die('Ошибка: Не указан email.');
 }
