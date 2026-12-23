@@ -191,14 +191,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
             <!-- Блок выбора основного тарифа (Радио) -->
             <h2>1. Выберите сувенир</h2>
             <div class="radio-group">
-                <?php foreach ($items as $key => $item) : ?>
-                <label class="card">
-                    <input type="radio" name="itemName" value="<?= $key ?>" data-price="<?= $item['price'] ?>" data-name="<?= htmlspecialchars($item['name']) ?>" required>
-                    <img src="<?= getImagePath($item['img']) ?>" alt="<?= $item['name'] ?>">
-                    <span class="title"><?= $item['name'] ?></span>
-                    <span class="price"><?= number_format($item['price'], 0, ',', ' ') ?> ₽</span>
-                </label>
-                <?php endforeach; ?>
             </div>
 
             <!-- Количество / Срок -->
