@@ -66,53 +66,6 @@ require_once 'configs/adminSettings.php';
 $orderNumber    = date('Ymd-His');
 $subject        = "Счет на оплату № Б-{$orderNumber} от " . date('d.m.Y');
 
-// счет
-$fullInvoiceHTML = getInvoice(
-    $itemNameKey,
-    $selectedAddons,
-    $quantity,
-    $customerName,
-    $customerPhone,
-    $orderNumber
-);
-$emailMessage = getEmailMessage(
-    $itemNameKey,
-    $selectedAddons,
-    $quantity,
-    $orderNumber
-);
-$responsibleInvoice = getResponsibleInvoice(
-    $itemNameKey,
-    $selectedAddons,
-    $quantity,
-    $customerName,
-    $customerPhone,
-    $orderNumber
-);
-
-
-// Отправка покупателю (с PDF-вложением)
-$resultCustomer = sendInvoiceEmail(
-    $customerEmail,
-    $customerName,
-    $subject,
-    $emailMessage,
-    $pdfContent,       // PDF-вложение
-    $pdfFilename
-);
-
-// Отправка админу (с PDF-вложением)
-$admin = getAdminSettings();
-$resultAdmin = sendInvoiceEmail(
-    $admin['email'],
-    'Администратор',
-    "Копия: " . $subject,
-    $emailMessage,
-    $pdfContent,
-    $pdfFilename
-);
-
-// Показываем результат
 ?>
 <!DOCTYPE html>
 <html lang="ru">
