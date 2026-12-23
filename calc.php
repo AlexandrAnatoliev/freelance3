@@ -206,9 +206,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
             <!-- Блок "Выбрано:" -->
             <div class="selected-items">
                 <h3>📋 Выбрано:</h3>
-                <ul class="selected-list" id="selectedList">
-                    <li class="empty-selection">Ничего не выбрано</li>
-                </ul>
             </div>
 
             <!-- Итог -->
