@@ -53,19 +53,6 @@ if ($userAnswer !== $correctAnswer) {
 // Очищаем капчу после успешной проверки
 unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
 
-// Получаем данные из формы
-$itemNameKey      = $_POST['itemName'] ?? null;
-$selectedAddons = $_POST['addons'] ?? [];
-$quantity       = (int) ($_POST['quantity'] ?? 1);
-$customerName   = htmlspecialchars($_POST['customer_name'] ?? '');
-$customerEmail  = $_POST['customer_email'] ?? '';
-$customerPhone  = htmlspecialchars($_POST['customer_phone'] ?? '');
-
-require_once 'configs/adminSettings.php';
-
-$orderNumber    = date('Ymd-His');
-$subject        = "Счет на оплату № Б-{$orderNumber} от " . date('d.m.Y');
-
 ?>
 <!DOCTYPE html>
 <html lang="ru">
