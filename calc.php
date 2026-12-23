@@ -215,9 +215,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
 
             <!-- Данные покупателя -->
             <h2>4. Ваши данные для получения счёта на оплату на почту</h2>
-            <input type="text" name="customer_name" placeholder="Наименование организации для счёта" required>
-            <input type="email" name="customer_email" placeholder="Email для отправки счета" required>
-            <input type="tel" name="customer_phone" placeholder="Телефон контакта" required>
 
             <!-- CAPTCHA -->
             <h2>5. Проверка: вы не робот?</h2>

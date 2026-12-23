@@ -61,10 +61,6 @@ $customerName   = htmlspecialchars($_POST['customer_name'] ?? '');
 $customerEmail  = $_POST['customer_email'] ?? '';
 $customerPhone  = htmlspecialchars($_POST['customer_phone'] ?? '');
 
-if (empty($customerEmail)) {
-    die('Ошибка: Не указан email.');
-}
-
 include_once 'invoice.php';
 require_once 'mailer.php';
 require_once 'configs/adminSettings.php';
