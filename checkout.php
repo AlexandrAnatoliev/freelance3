@@ -62,7 +62,6 @@ $customerEmail  = $_POST['customer_email'] ?? '';
 $customerPhone  = htmlspecialchars($_POST['customer_phone'] ?? '');
 
 require_once 'configs/adminSettings.php';
-require_once 'generatePDF.php';
 
 $orderNumber    = date('Ymd-His');
 $subject        = "Счет на оплату № Б-{$orderNumber} от " . date('d.m.Y');
@@ -91,9 +90,6 @@ $responsibleInvoice = getResponsibleInvoice(
     $orderNumber
 );
 
-// Генерация PDF
-$pdfContent = generatePDF($fullInvoiceHTML);
-$pdfFilename = "Счёт_{$orderNumber}.pdf";
 
 // Отправка покупателю (с PDF-вложением)
 $resultCustomer = sendInvoiceEmail(
