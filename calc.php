@@ -201,14 +201,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
             <!-- Блок дополнительных услуг (Чекбоксы) -->
             <h2>3. Выберите нанесение</h2>
             <div class="checkbox-group">
-                <?php foreach ($addons as $key => $addon) : ?>
-                <label class="card small">
-                    <input type="checkbox" name="addons[]" value="<?= $key ?>" data-price="<?= $addon['price'] ?>" data-name="<?= htmlspecialchars($addon['name']) ?>">
-                    <img src="<?= getImagePath($addon['img']) ?>" alt="<?= $addon['name'] ?>">
-                    <span class="title"><?= $addon['name'] ?></span>
-                    <span class="price">+<?= number_format($addon['price'], 0, ',', ' ') ?> ₽</span>
-                </label>
-                <?php endforeach; ?>
             </div>
 
             <!-- Блок "Выбрано:" -->
