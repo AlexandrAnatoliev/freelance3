@@ -61,7 +61,6 @@ $customerName   = htmlspecialchars($_POST['customer_name'] ?? '');
 $customerEmail  = $_POST['customer_email'] ?? '';
 $customerPhone  = htmlspecialchars($_POST['customer_phone'] ?? '');
 
-require_once 'mailer.php';
 require_once 'configs/adminSettings.php';
 require_once 'generatePDF.php';
 
