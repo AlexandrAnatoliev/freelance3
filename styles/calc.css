@@ -1,0 +1,263 @@
+body { 
+  font-family: Arial, sans-serif; 
+  background: #f5f7fa; 
+  padding: 20px; 
+}
+
+.calculator { 
+  max-width: 900px; 
+  margin: 0 auto; 
+  background: white; 
+  padding: 30px; 
+  border-radius: 16px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+}
+
+h1 { 
+  text-align: center; 
+  color: #2c3e50; 
+}
+
+h2 { 
+  font-size: 1.3rem; 
+  margin-top: 30px; 
+  border-bottom: 2px solid #ecf0f1; 
+  padding-bottom: 10px; 
+}
+
+.radio-group, .checkbox-group { 
+  display: flex; 
+  gap: 20px; 
+  flex-wrap: wrap; 
+}
+
+.card { 
+  flex: 1; 
+  min-width: 160px; 
+  border: 2px solid #ddd; 
+  border-radius: 16px; 
+  padding: 20px 10px; 
+  text-align: center; 
+  cursor: pointer; 
+  background: #fff;
+  transition: all 0.2s; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center;
+}
+
+.card.small { 
+  min-width: 120px; 
+}
+
+.card img { 
+  width: 100px; 
+  height: 100px; 
+  object-fit: cover; 
+  border-radius: 50%; 
+  margin-bottom: 10px; 
+  background: #f0f0f0; 
+}
+
+.card .title { 
+  font-weight: bold; 
+  margin: 5px 0; 
+}
+
+.card .price { 
+  font-size: 1.2rem; 
+  color: #27ae60; 
+  font-weight: bold; 
+}
+
+.card input { 
+  display: none; 
+}
+
+.card:hover { 
+  border-color: #3498db; 
+}
+
+.card:has(input:checked) { 
+  border-color: #3498db; 
+  background: #ebf5ff; 
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2); 
+}
+
+.quantity-block { 
+  margin: 20px 0; 
+  display: flex; 
+  align-items: center; 
+  gap: 15px; 
+}
+
+.quantity-block select { 
+  min-width: 120px; 
+  width: 32%; 
+  padding: 10px; 
+  font-size: 1.2rem; 
+  text-align: center; 
+  border: 1px solid #ccc; 
+  border-radius: 8px; 
+}
+
+.total-block { 
+  font-size: 2rem; 
+  font-weight: bold; 
+  text-align: right; 
+  margin: 20px 0; 
+  padding: 20px; 
+  background: #f8f9fa; 
+  border-radius: 12px; 
+}
+
+.total-block span { 
+  color: #e67e22; 
+}
+
+input[type="text"], input[type="email"], input[type="tel"] {
+  width: 100%; 
+  padding: 14px; 
+  margin-bottom: 15px; 
+  border: 1px solid #ccc; 
+  border-radius: 8px;
+  font-size: 1rem; 
+  box-sizing: border-box;
+}
+
+button {
+  background: #1e8449; 
+  color: white; 
+  border: none; 
+  padding: 16px 30px; 
+  font-size: 1.2rem;
+  border-radius: 50px; 
+  width: 100%; 
+  cursor: pointer; 
+  font-weight: bold; 
+  transition: 0.2s;
+}
+
+button:hover { 
+  background: #2ecc71; 
+}
+
+.selected-items {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #1e8449;
+}
+
+.selected-items h3 {
+  margin: 0 0 10px;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.selected-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.selected-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+}
+
+.selected-list li:last-child {
+  border-bottom: none;
+}
+
+.selected-list .item-name {
+  font-weight: 500;
+}
+
+.selected-list .item-price {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.empty-selection {
+  color: #999;
+  font-style: italic;
+  padding: 10px 0;
+}
+
+/* Стили для капчи */
+.captcha-block {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.captcha-question {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.captcha-input {
+    width: 97%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.captcha-input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+input[type="text"].error,
+input[type="email"].error,
+input[type="tel"].error {
+    border-color: #dc3545;
+    background: #fff5f5;
+}
+
+.captcha-input.error {
+    border-color: #dc3545;
+    background: #fff5f5;
+}
+
+.captcha-hint {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+}
+
+.warning-box {
+  display: block;
+  color: #d32f2f;
+  background: #fff3f3;
+  border: 1px solid #d32f2f;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+/* Скрываем, если выбран сувенир */
+#orderForm:has(input[name="itemName"]:checked) #souvenirWarning {
+  display: none;
+}
+
+/* Скрываем, если НЕТ ни одного отмеченного нанесения */
+#orderForm:not(:has(input[name="addons[]"]:checked)) #souvenirWarning {
+  display: none;
+}
+
+#quantityWarning {
+  display: none;
+}
