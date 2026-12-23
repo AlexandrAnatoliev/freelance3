@@ -214,16 +214,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
                 <?php endforeach; ?>
             </div>
 
-            <!-- Предупреждение: нанесение без сувенира -->
-            <div id="souvenirWarning" class="warning-box">
-                ⚠️ Сначала выберите сувенир
-            </div>
-
-            <!-- Предупреждение: нанесение без количества -->
-            <div id="quantityWarning" class="warning-box">
-                ⚠️ Сначала выберите количество! Цена нанесения зависит от количества.
-            </div>
-
             <!-- Блок "Выбрано:" -->
             <div class="selected-items">
                 <h3>📋 Выбрано:</h3>
