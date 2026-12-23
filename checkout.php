@@ -61,7 +61,6 @@ $customerName   = htmlspecialchars($_POST['customer_name'] ?? '');
 $customerEmail  = $_POST['customer_email'] ?? '';
 $customerPhone  = htmlspecialchars($_POST['customer_phone'] ?? '');
 
-include_once 'invoice.php';
 require_once 'mailer.php';
 require_once 'configs/adminSettings.php';
 require_once 'generatePDF.php';
@@ -156,10 +155,6 @@ $resultAdmin = sendInvoiceEmail(
             <a href="calc.php" class="btn btn-back">
                 ← ВЕРНУТЬСЯ К КАЛЬКУЛЯТОРУ
             </a>
-        </div>
-
-        <div class="invoice-preview">
-            <?= $responsibleInvoice ?>
         </div>
 
         <div class="print-note">
