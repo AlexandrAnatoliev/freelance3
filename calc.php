@@ -234,8 +234,6 @@ $_SESSION['addon_prices_session'] = $addon_prices;
                     💡 Введите результат математического выражения цифрой
                 </div>
             </div>
-
-            <button type="submit">Заказать и получить счёт на оплату на email</button>
         </form>
     </div>
 
