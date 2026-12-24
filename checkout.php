@@ -11,12 +11,12 @@ $clientIP = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (isIpRateLimited($clientIP, 30)) {
         $_SESSION['error_message'] = 'Слишком много запросов. Пожалуйста, подождите 30 секунд и попробуйте снова.';
-        header('Location: calc.php');
+        header('Location: page1.php');
         exit;
     }
 }
 
-$location = 'Location: calc.php';
+$location = 'Location: page1.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header($location);
@@ -71,7 +71,7 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
         </div>
 
         <div class="action-buttons">
-            <a href="calc.php" class="btn btn-back">
+            <a href="page1.php" class="btn btn-back">
                 ← ВЕРНУТЬСЯ К КАПЧЕ
             </a>
         </div>
