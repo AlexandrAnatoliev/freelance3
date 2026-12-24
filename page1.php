@@ -41,9 +41,10 @@ $captcha = generateCaptcha();
             <!-- CAPTCHA -->
             <h2>5. Проверка: вы не робот?</h2>
             <div class="captcha-block">
-                <div class="captcha-question">
+                <div class="captcha-question" id="captchaQuestion">
                     🤔 Сколько будет: <?= htmlspecialchars($captcha['question']) ?>?
                 </div>
+                
                 <input
                     type="number"
                     name="captcha"
@@ -51,6 +52,7 @@ $captcha = generateCaptcha();
                     placeholder="Введите ответ цифрой"
                     required
                     id="captchaInput"
+                    aria-labelledby="captchaQuestion"
                 >
                 <div class="captcha-hint">
                     💡 Введите результат математического выражения цифрой
