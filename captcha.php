@@ -74,12 +74,8 @@ function isIpRateLimited(string $ip, int $interval = 30, ?string $storageFile = 
     $tmpFile = $storageFile . '.tmp.' . uniqid('', true);
     $written = file_put_contents($tmpFile, json_encode($data, JSON_UNESCAPED_UNICODE), LOCK_EX);
 
-    if ($written === false) {
-        // При ошибке записи не блокируем, чтобы не мешать работе сервиса
-        return false;
-    }
-
-    if (!rename($tmpFile, $storageFile)) {
+    // При ошибке записи не блокируем, чтобы не мешать работе сервиса
+    if ($written === false || !rename($tmpFile, $storageFile)) {
         @unlink($tmpFile);
         return false;
     }
