@@ -5,17 +5,14 @@
  * page1.php - Страница с капчей
  * =====================================================================
  *
- * Как настраивать:
- *
  * Зависимости:
  *   - styles/calc.css (стили страницы)
  */
 
 declare(strict_types=1);
 
-require_once 'captcha.php';
-
 // Генерируем капчу при загрузке страницы
+require_once 'captcha.php';
 $captcha = generateCaptcha();
 ?>
 
@@ -26,13 +23,16 @@ $captcha = generateCaptcha();
     <title>Страница с капчей</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="page">
+
+      <!-- Вывод предупреждения капчи об ошибках -->
       <?php if (isset($_SESSION['error_message'])) : ?>
-    <div style="color: red; border: 1px solid red; padding: 10px; margin-bottom: 15px; background: #fff5f5;">
+        <div style="color: red; border: 1px solid red; padding: 10px; margin-bottom: 15px; background: #fff5f5;">
             <?= htmlspecialchars($_SESSION['error_message']) ?>
-    </div>
-            <?php unset($_SESSION['error_message']); ?>
+        </div>
+        <?php unset($_SESSION['error_message']); ?>
       <?php endif; ?>
       
         <h1>Страница с капчей</h1>
