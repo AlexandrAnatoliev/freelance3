@@ -2,8 +2,7 @@
 
 declare(strict_types=1);
 
-// раскомментировать для вывода ошибок на экран
-require_once 'utils/session.php';
+require_once 'captcha.php';
 require_once 'utils/rateLimit.php';
 
 $clientIP = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';

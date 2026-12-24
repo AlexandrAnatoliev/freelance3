@@ -13,7 +13,6 @@
 
 declare(strict_types=1);
 
-require_once 'utils/session.php';
 require_once 'captcha.php';
 
 // Генерируем капчу при загрузке страницы
