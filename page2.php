@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 require_once 'captcha.php';
-require_once 'utils/rateLimit.php';
 
 $clientIP = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
 
