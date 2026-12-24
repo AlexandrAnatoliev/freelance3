@@ -45,15 +45,17 @@ $captcha = generateCaptcha();
                     🤔 Сколько будет: <?= htmlspecialchars($captcha['question']) ?>?
                 </div>
                 
-                <input
-                    type="number"
-                    name="captcha"
-                    class="captcha-input"
-                    placeholder="Введите ответ цифрой"
-                    required
-                    id="captchaInput"
-                    aria-labelledby="captchaQuestion"
-                >
+                <label>
+                  <input
+                      type="number"
+                      name="captcha"
+                      class="captcha-input"
+                      placeholder="Введите ответ цифрой"
+                      required
+                      id="captchaInput"
+                      aria-labelledby="captchaQuestion"
+                  >
+                </label>
                 <div class="captcha-hint">
                     💡 Введите результат математического выражения цифрой
                 </div>
