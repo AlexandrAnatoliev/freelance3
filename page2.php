@@ -71,7 +71,7 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
 
         <p>Вы успешно прошли капчу</p><br>
 
-        <a href="page1.php" class="btn btn-back">
+        <a href="page1.php">
                 ← ВЕРНУТЬСЯ К КАПЧЕ
         </a>
     </div>
