@@ -53,30 +53,27 @@ if ($userAnswer !== $correctAnswer) {
 unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
 
 ?>
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Заказ оформлен - Счет на оплату</title>
+    <title>Страница сайта</title>
     <link rel="stylesheet" href="styles/checkout.css">
 </head>
 <body>
     <div class="result-container">
-        <h1>✓ Заказ оформлен!</h1>
+        <h1>Страница сайта</h1>
 
         <div class="success-message">
-            <p>Наш менеджер свяжется с вами дополнительно.</p><br>
+            <p>Вы успешно прошли капчу</p><br>
         </div>
 
         <div class="action-buttons">
             <a href="calc.php" class="btn btn-back">
-                ← ВЕРНУТЬСЯ К КАЛЬКУЛЯТОРУ
+                ← ВЕРНУТЬСЯ К КАПЧЕ
             </a>
-        </div>
-
-        <div class="print-note">
-            <p>📧 Полная версия версия счета отправлена на вашу почту для удобной оплаты с телефона</p>
         </div>
     </div>
 </body>
