@@ -25,10 +25,10 @@ $captcha = generateCaptcha();
 <head>
     <meta charset="UTF-8">
     <title>Страница с капчей</title>
-    <link rel="stylesheet" href="styles/calc.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="calculator">
+    <div class="page">
       <?php if (isset($_SESSION['error_message'])) : ?>
     <div style="color: red; border: 1px solid red; padding: 10px; margin-bottom: 15px; background: #fff5f5;">
             <?= htmlspecialchars($_SESSION['error_message']) ?>
