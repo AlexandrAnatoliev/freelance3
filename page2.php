@@ -58,24 +58,18 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Страница сайта</title>
-    <link rel="stylesheet" href="styles/checkout.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="page">
         <h1>Страница сайта</h1>
 
-        <div class="success-message">
-            <p>Вы успешно прошли капчу</p><br>
-        </div>
+        <p>Вы успешно прошли капчу</p><br>
 
-        <div class="action-buttons">
-            <a href="page1.php" class="btn btn-back">
+        <a href="page1.php" class="btn btn-back">
                 ← ВЕРНУТЬСЯ К КАПЧЕ
-            </a>
-        </div>
+        </a>
     </div>
 </body>
 </html>
