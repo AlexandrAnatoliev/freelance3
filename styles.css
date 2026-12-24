@@ -25,23 +25,6 @@ h2 {
   padding-bottom: 10px; 
 }
 
-button {
-  background: #1e8449; 
-  color: white; 
-  border: none; 
-  padding: 16px 30px; 
-  font-size: 1.2rem;
-  border-radius: 50px; 
-  width: 100%; 
-  cursor: pointer; 
-  font-weight: bold; 
-  transition: 0.2s;
-}
-
-button:hover { 
-  background: #2ecc71; 
-}
-
 .selected-items {
   margin: 20px 0;
   padding: 15px;
