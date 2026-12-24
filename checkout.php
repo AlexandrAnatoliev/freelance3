@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 // раскомментировать для вывода ошибок на экран
-require_once 'utils/debug.php';
 require_once 'utils/session.php';
 require_once 'utils/rateLimit.php';
 
