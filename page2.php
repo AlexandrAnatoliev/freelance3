@@ -3,11 +3,11 @@
 declare(strict_types=1);
 /**
  * =====================================================================
- * page2.php - Страница на которую переходим после капчи 
+ * page2.php - Страница на которую переходим после капчи
  * =====================================================================
  *
  * Зависимости:
- *   - styles/calc.css (стили страницы)
+ *   - styles.css (стили страницы)
  */
 
 require_once 'captcha.php';
@@ -16,12 +16,10 @@ $clientIP = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
 $location = 'Location: page1.php';
 
 // Проверка CAPTCHA
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    if (isIpRateLimited($clientIP, 30)) {
-        $_SESSION['error_message'] = 'Слишком много запросов. Пожалуйста, подождите 30 секунд и попробуйте снова.';
-        header($location);
-        exit;
-    }
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isIpRateLimited($clientIP, 30) ) {
+    $_SESSION['error_message'] = 'Слишком много запросов. Пожалуйста, подождите 30 секунд и попробуйте снова.';
+    header($location);
+    exit;
 }
 
 // Проверка CAPTCHA
