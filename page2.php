@@ -61,6 +61,7 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Страница сайта</title>
     <link rel="stylesheet" href="styles/checkout.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="result-container">
