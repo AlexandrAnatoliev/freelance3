@@ -160,10 +160,6 @@ $addon_prices = [
         ],
     ],
 ];
-
-$_SESSION['items_session'] = $items;
-$_SESSION['addons_session'] = $addons;
-$_SESSION['addon_prices_session'] = $addon_prices;
 ?>
 
 <!DOCTYPE html>
