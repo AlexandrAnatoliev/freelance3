@@ -19,10 +19,7 @@
 declare(strict_types=1);
 
 // раскомментировать для вывода ошибок на экран
-require_once 'utils/debug.php';
-require_once 'utils/imagePath.php';
 require_once 'utils/session.php';
-require_once 'utils/selector.php';
 require_once 'captcha.php';
 
 // Генерируем капчу при загрузке страницы
