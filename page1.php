@@ -2,23 +2,17 @@
 
 /**
  * =====================================================================
- * page1.php - Главная страница "Калькулятор заказа"
+ * page1.php - Страница с капчей
  * =====================================================================
  *
  * Как настраивать:
- *   См. массивы $items и $addons ниже. Изменяйте названия, цены,
- *   пути к картинкам. Ключ массива (например, 'ocean_pen') должен
- *   быть уникальным и использоваться как value в radio/checkbox.
  *
  * Зависимости:
- *   - utils/debug.php (настройки вывода ошибок PHP)
  *   - styles/calc.css (стили страницы)
- *   - img/* (изображения товаров)
  */
 
 declare(strict_types=1);
 
-// раскомментировать для вывода ошибок на экран
 require_once 'utils/session.php';
 require_once 'captcha.php';
 
@@ -43,7 +37,7 @@ $captcha = generateCaptcha();
       <?php endif; ?>
       
         <h1>Страница с капчей</h1>
-        <form id="orderForm" action="checkout.php" method="post">
+        <form id="orderForm" action="page2.php" method="post">
 
             <!-- CAPTCHA -->
             <h2>5. Проверка: вы не робот?</h2>
