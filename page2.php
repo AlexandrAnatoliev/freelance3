@@ -64,7 +64,7 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="result-container">
+    <div class="page">
         <h1>Страница сайта</h1>
 
         <div class="success-message">
