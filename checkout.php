@@ -68,12 +68,6 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
 
         <div class="success-message">
             <p>Наш менеджер свяжется с вами дополнительно.</p><br>
-            <p>Счет отправлен на <strong><?= htmlspecialchars($customerEmail) ?></strong>
-            <?php if (!empty($customerPhone)) : ?>
-                (<strong><?= htmlspecialchars($customerPhone) ?></strong>)
-            <?php endif; ?></p>
-            <p>Копия на <strong><?= htmlspecialchars($admin['email']) ?></strong>
-                (<strong><?= htmlspecialchars($admin['name']) ?></strong>)</p>
         </div>
 
         <?php if (!$resultCustomer) : ?>
