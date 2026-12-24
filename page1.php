@@ -25,7 +25,7 @@ $captcha = generateCaptcha();
 <head>
     <meta charset="UTF-8">
     <title>Страница с капчей</title>
-    <link rel="stylesheet" href="styles/calc.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="calculator">
