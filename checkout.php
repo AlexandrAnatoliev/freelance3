@@ -70,16 +70,6 @@ unset($_SESSION['captcha_answer'], $_SESSION['captcha_generated_at']);
             <p>Наш менеджер свяжется с вами дополнительно.</p><br>
         </div>
 
-        <?php if (!$resultCustomer) : ?>
-            <div class="email-status email-error">
-                <strong>⚠ Внимание!</strong> Письмо не было отправлено. Проверьте настройки почты.
-            </div>
-        <?php else : ?>
-            <div class="email-status email-success">
-                <strong>✓ Письмо успешно отправлено!</strong> Проверьте папку «Спам», если не видите письма.
-            </div>
-        <?php endif; ?>
-
         <div class="action-buttons">
             <a href="calc.php" class="btn btn-back">
                 ← ВЕРНУТЬСЯ К КАЛЬКУЛЯТОРУ
